@@ -1,0 +1,18 @@
+# Sanal ortam - requirements.txt ile herkes kendininkini kurar
+.venv/
+
+# Python'un otomatik urettigi onbellek
+__pycache__/
+
+# Makineye ozel ayarlar - sablonu example.env'de (ASLA push edilmez)
+.env
+
+# Buyuk model dosyalari - GitHub 100 MB limitini asiyor
+*.pt
+*.weights
+
+# macOS'un otomatik urettigi dosyalar
+.DS_Store
+
+# Henuz yerlestirilmemis dosyalar
+_ayrilacaklar/
