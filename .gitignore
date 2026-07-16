@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+*.pt
+*.pth
+*.onnx
+
+computer-vision/assets/videos/*
+!computer-vision/assets/videos/.gitkeep
+
+computer-vision/results/*
+!computer-vision/results/.gitkeep
