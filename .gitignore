@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual Environment
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model files
+*.pt
+*.onnx
+*.engine
+
+
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
