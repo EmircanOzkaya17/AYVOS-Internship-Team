@@ -3,7 +3,7 @@ import cv2
 
 model = YOLO("yolo11n.pt")
 
-img= cv2.imread(r"C:\Users\MELSA ÖZKAYA\Desktop\Staj_1\12\assets\people.jpg")
+img= cv2.imread(r"C:\Users\MELSA ÖZKAYA\Desktop\AYVOS-Internship-Team\12- people detection\assets\people.jpg")
 
 # En boy oranını koruyarak yeniden boyutlandırma
 img = cv2.resize(

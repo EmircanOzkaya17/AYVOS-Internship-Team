@@ -15,7 +15,7 @@ detection_model = AutoDetectionModel.from_pretrained(
     device="cuda"
 )
 
-cap = cv2.VideoCapture(r"C:\Users\MELSA ÖZKAYA\Desktop\Staj_1\12\assets\drone.mp4")
+cap = cv2.VideoCapture(r"C:\Users\MELSA ÖZKAYA\Desktop\AYVOS-Internship-Team\12- people detection\assets\drone.mp4")
 
 prev_time = time.time() 
 

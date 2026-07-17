@@ -12,7 +12,7 @@ import time
 
 model = YOLO("yolo11m.pt")
 
-cap = cv2.VideoCapture(r"C:\Users\MELSA ÖZKAYA\Desktop\Staj_1\12\assets\drone.mp4")
+cap = cv2.VideoCapture(r"C:\Users\MELSA ÖZKAYA\Desktop\AYVOS-Internship-Team\12- people detection\assets\drone.mp4")
 # Video okumak için VideoCapture nesnesi oluşturuyoruz
 
 prev_time = time.time() 
