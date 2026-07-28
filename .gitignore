@@ -16,3 +16,13 @@ __pycache__/
 
 # Henuz yerlestirilmemis dosyalar
 _ayrilacaklar/
+
+# Sonuc videolari - repoya girmez, README'deki Drive linkinden erisilir
+# (scriptlerle assets'ten yeniden de uretilebilirler)
+results/**/*.mp4
+
+# GitHub'in 100 MB sert limitini asan tek girdi videosu
+assets/06_nesne_tespiti_yolo/kalabalık.mp4
+
+# Kokteki ekran goruntuleri - projeye dahil degil
+image*.png
