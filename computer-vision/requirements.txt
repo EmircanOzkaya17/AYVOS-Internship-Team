@@ -3,3 +3,7 @@ opencv-python
 matplotlib
 ultralytics
 lap>=0.5.12
+torch
+torchvision
+Pillow
+scikit-learn
