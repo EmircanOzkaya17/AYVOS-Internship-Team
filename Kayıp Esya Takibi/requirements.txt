@@ -1,0 +1,32 @@
+# =====================================================================
+#  Bagimliliklar
+# ---------------------------------------------------------------------
+#  ONERILEN KURULUM:  python install.py
+#     Kurulu olanlari atlar, yalnizca eksikleri kurar ve PyTorch'u
+#     ultralytics'ten ONCE kurarak GPU surumunun korunmasini saglar.
+#
+#  Bu dosya duz `pip install -r requirements.txt` icin birakilmistir.
+#  DIKKAT: Bu yolla kurarsaniz Windows'ta torch'un CPU surumu gelebilir.
+# =====================================================================
+
+# --- Cekirdek ---
+numpy>=1.26.0
+opencv-python>=4.9.0
+python-dotenv>=1.0.0
+
+# --- PyTorch ---
+# Windows + GPU icin once su komutu calistirin:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
+# Kendi CUDA surumunuze uygun komut: https://pytorch.org/get-started/locally/
+torch>=2.2.0
+torchvision>=0.17.0
+
+# --- YOLO tespiti + BoT-SORT takibi ---
+ultralytics>=8.3.0
+
+# --- ReID (OSNet) - asagidakilerden BIRI yeterlidir ---
+# reid.py sirasiyla torchreid -> torchscript -> boxmot dener
+# (.env icindeki REID_BACKEND ile sabitlenebilir).
+boxmot
+# torchreid (resmi kaynak, pip'teki paket eskidir):
+#   pip install git+https://github.com/KaiyangZhou/deep-person-reid.git
