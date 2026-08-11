@@ -17,8 +17,7 @@ X = df.iloc[:, :-1].values
 # Son sütun (0: Oturuyor, 1: Ayakta) bizim etiketimizdir -> y
 y = df.iloc[:, -1].values
 
-# 3. Veriyi Eğitim ve Test Olarak İkiye Ayır
-# Verinin %80'ini modele öğretmek için, %20'sini ise modeli test etmek için ayırıyoruz.
+#%20 test
 X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42)
 
 print(f"Eğitim için ayrılan satır sayısı: {len(X_train)}")

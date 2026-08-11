@@ -21,8 +21,9 @@ _ayrilacaklar/
 # (scriptlerle assets'ten yeniden de uretilebilirler)
 results/**/*.mp4
 
-# GitHub'in 100 MB sert limitini asan tek girdi videosu
+# GitHub'in 100 MB sert limitini asan girdi videolari
 assets/06_nesne_tespiti_yolo/kalabalık.mp4
+assets/08_esya_takibi/source-2.mp4
 
 # Kokteki ekran goruntuleri - projeye dahil degil
 image*.png
